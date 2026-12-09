@@ -1,0 +1,21 @@
+
+{
+  "id": "./",
+  "name": "TrackFood - Discover Nearby Food",
+  "short_name": "TrackFood",
+  "description": "Temukan tempat makan terdekat dengan TrackFood.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080b16",
+  "theme_color": "#080b16",
+  "icons": [
+    {
+      "src": "./app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
